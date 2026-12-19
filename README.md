@@ -50,4 +50,13 @@ Los endpoints de gestión requieren `Authorization: Bearer TOKEN`.
 No subir `.env`, contraseñas reales ni claves privadas al repositorio. `.env.example` contiene únicamente valores de ejemplo. Cambiar `JWT_SECRET` antes de ejecutar.
 
 ## Estado del proyecto
-Esta es una base inicial de desarrollo. Debe ejecutarse y probarse en el equipo antes de documentar capturas, resultados o afirmar que las funcionalidades están verificadas.
+
+El proyecto cuenta con una versión funcional del Producto Mínimo Viable (PMV), ejecutada en entorno local.
+
+Se realizaron pruebas de conexión con la base de datos MySQL, registro e inicio de sesión de usuarios, validación de datos, protección de rutas mediante autenticación JWT y consulta de productos, clientes, servicios y solicitudes.
+
+También se verificó el registro de clientes, servicios y solicitudes, así como la actualización del estado de las solicitudes.
+
+Las pruebas se realizaron utilizando Thunder Client y la interfaz web del proyecto.
+
+El PMV continúa en desarrollo y puede ampliarse con nuevas funcionalidades y mejoras.
