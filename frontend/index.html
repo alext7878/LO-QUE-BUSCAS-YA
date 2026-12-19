@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LO QUE BUSCAS YA</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <header><h1>LO QUE BUSCAS YA</h1><p>Gestión sencilla para pequeños negocios</p></header>
+    <section class="panel" id="acceso">
+      <h2>Iniciar sesión</h2>
+      <form id="login">
+        <input name="correo" type="email" placeholder="Correo electrónico" required>
+        <input name="password" type="password" placeholder="Contraseña" required>
+        <button>Ingresar</button>
+      </form>
+      <hr>
+      <h2>Crear cuenta</h2>
+      <form id="registro">
+        <input name="nombre" placeholder="Nombre" required>
+        <input name="correo" type="email" placeholder="Correo electrónico" required>
+        <input name="password" type="password" minlength="8" placeholder="Contraseña (mínimo 8 caracteres)" required>
+        <button>Registrarme</button>
+      </form>
+    </section>
+    <section class="panel oculto" id="app">
+      <div class="barra"><h2 id="saludo"></h2><button id="salir" class="secundario">Cerrar sesión</button></div>
+      <nav>
+        <button data-seccion="productos">Productos</button>
+        <button data-seccion="clientes">Clientes</button>
+        <button data-seccion="servicios">Servicios</button>
+        <button data-seccion="solicitudes">Solicitudes</button>
+      </nav>
+      <p id="mensaje"></p>
+      <div id="contenido"><p>Selecciona un módulo para consultar sus registros.</p></div>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>

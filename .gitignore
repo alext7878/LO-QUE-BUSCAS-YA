@@ -1,0 +1,18 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno y datos privados
+.env
+.env.*
+!.env.example
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales y registros
+*.log
+npm-debug.log*
+
+# Configuración local del editor
+.vscode/
